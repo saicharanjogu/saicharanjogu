@@ -15,8 +15,6 @@ I build stateful LLM and voice agents that run on live traffic, not just in demo
 
 ---
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-charanjogu.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://charanjogu.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-saicharanjogu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saicharanjogu)
 [![Email](https://img.shields.io/badge/Email-saicharanjogu0@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saicharanjogu0@gmail.com)
 
 ---
